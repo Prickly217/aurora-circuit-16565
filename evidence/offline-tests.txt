@@ -1,0 +1,7 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> aurora-circuit-training@1.0.0 test:offline
+> node tests/offline.mjs
+
+PASS offline actual audio analyser after Start, mute/resume: {"engine":{"context":"running","peak":0.2005401849746704,"rms":0.09530081981185484},"muted":{"context":"suspended","peak":0.25189751386642456,"rms":0.0777179841421529}}
+PASS offline file:// play.html | Chromium 151.0.7922.34 WebGL2 | no server, no network | keyboard pedal burst and E respawn, pause at 00:00.766, resume, 3 views, restart | 0 errors.

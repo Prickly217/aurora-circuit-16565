@@ -1,0 +1,19 @@
+=== . ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+added 3 packages in 12s
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+=== starter ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+added 2 packages in 3s
+=== reference ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+added 2 packages in 3s
+starter independent root URL PASS (normal entry has no test interface, no external requests) http://127.0.0.1:4191/?test=1 {"engine":"2.25.0","renderer":"webgl2","canvas":[1100,720],"entities":143,"orthoHeight":10,"cameraX":4.599999904632568,"cameraY":1.5800000429153442,"lead":0,"visual":{"rivals":[false,false,false],"exhaust":0,"sparks":0,"smoke":0,"zoomFactor":1,"intensity":0,"flameLength":0,"carShake":0,"collision":0,"flash":0,"playerVisible":true,"ghostFX":[{"exhaust":0,"sparks":0,"smoke":0,"flameLength":0,"collision":0,"acceleration":0,"throttle":0,"boost":0,"drift":false,"brake":false,"contactKind":"","wallSparkCount":0,"wallGlow":false,"wallHit":null,"wallEnvelope":0},{"exhaust":0,"sparks":0,"smoke":0,"flameLength":0,"collision":0,"acceleration":0,"throttle":0,"boost":0,"drift":false,"brake":false,"contactKind":"","wallSparkCount":0,"wallGlow":false,"wallHit":null,"wallEnvelope":0},{"exhaust":0,"sparks":0,"smoke":0,"flameLength":0,"collision":0,"acceleration":0,"throttle":0,"boost":0,"drift":false,"brake":false,"contactKind":"","wallSparkCount":0,"wallGlow":false,"wallHit":null,"wallEnvelope":0}],"wallSparkCount":0,"wallGlow":false,"wallHit":null,"wallEnvelope":0,"railFaces":{"inner":21.6,"outer":30.4},"cameraShake":0,"boostCameraEnvelope":0},"cssSize":[1100,720],"pixelRatio":1,"portrait":false,"cameraZ":-22.25,"phase":"ready","mode":0}
+reference independent root URL PASS (normal entry has no test interface, no external requests) http://127.0.0.1:4192/?test=1 {"engine":"2.25.0","renderer":"webgl2","canvas":[1100,720],"entities":143,"orthoHeight":10,"cameraX":4.599999904632568,"cameraY":1.5800000429153442,"lead":0,"visual":{"rivals":[false,false,false],"exhaust":0,"sparks":0,"smoke":0,"zoomFactor":1,"intensity":0,"flameLength":0,"carShake":0,"collision":0,"flash":0,"playerVisible":true,"ghostFX":[{"exhaust":0,"sparks":0,"smoke":0,"flameLength":0,"collision":0,"acceleration":0,"throttle":0,"boost":0,"drift":false,"brake":false,"contactKind":"","wallSparkCount":0,"wallGlow":false,"wallHit":null,"wallEnvelope":0},{"exhaust":0,"sparks":0,"smoke":0,"flameLength":0,"collision":0,"acceleration":0,"throttle":0,"boost":0,"drift":false,"brake":false,"contactKind":"","wallSparkCount":0,"wallGlow":false,"wallHit":null,"wallEnvelope":0},{"exhaust":0,"sparks":0,"smoke":0,"flameLength":0,"collision":0,"acceleration":0,"throttle":0,"boost":0,"drift":false,"brake":false,"contactKind":"","wallSparkCount":0,"wallGlow":false,"wallHit":null,"wallEnvelope":0}],"wallSparkCount":0,"wallGlow":false,"wallHit":null,"wallEnvelope":0,"railFaces":{"inner":21.6,"outer":30.4},"cameraShake":0,"boostCameraEnvelope":0},"cssSize":[1100,720],"pixelRatio":1,"portrait":false,"cameraZ":-22.25,"phase":"ready","mode":0}

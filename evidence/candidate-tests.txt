@@ -1,0 +1,17 @@
+PASS R1 acceleration, steering, braking, drag
+PASS R2 physical rail clearance/bounce and legacy off-road recovery
+PASS R3 expected forward, reverse, wrong gate, off road
+PASS R4 12 ordered crossings, exactly three laps
+PASS R5 lap totals, best time, finish freeze
+PASS R6 deterministic 60Hz recording, separate state
+PASS R7 fresh state after a race
+Model checks: 7/7. UI, independent loading, audio and real input require separate inspection.
+=== starter expected incomplete, exit 1 ===
+FAIL R1 acceleration, steering, braking, drag - The expression evaluated to a falsy value:
+FAIL R2 physical rail clearance/bounce and legacy off-road recovery - The expression evaluated to a falsy value:
+FAIL R3 expected forward, reverse, wrong gate, off road - Expected values to be strictly deep-equal:
+FAIL R4 12 ordered crossings, exactly three laps - Expected values to be strictly deep-equal:
+FAIL R5 lap totals, best time, finish freeze - Expected values to be strictly equal:
+FAIL R6 deterministic 60Hz recording, separate state - The expression evaluated to a falsy value:
+PASS R7 fresh state after a race
+Model checks: 1/7. UI, independent loading, audio and real input require separate inspection.

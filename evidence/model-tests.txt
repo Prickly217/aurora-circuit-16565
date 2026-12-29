@@ -1,0 +1,79 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> aurora-circuit-training@1.0.0 test
+> node --test tests/*.test.mjs
+
+R2 boundary and actual input recovery: max radius 36.00000000000001 road speed 8.656666666666673
+R5 binary keyboard-style inputs (250ms update interval): [ 12.926019324239537, 11.85702431141247, 11.866810045038982 ] off-track ticks: 0
+Actual replay laps: [ 13.82255368203704, 12.743297365458645, 12.742813379306703 ] total: 39.30866442680239 ticks: 2359 gate sequence: 0,1,2,3,0,1,2,3,0,1,2,3,0
+Ghost replay: [ 14.537663337797662, 14.565456211080713, 14.254832647294641 ]
+First off-road sample: 8 units/s
+✔ R1 bounded acceleration and active braking (34.799832ms)
+✔ R2 off-road reduces speed; road reentry can accelerate (7.970054ms)
+✔ R3 forward expected gate only; reverse and offroad rejected (0.509737ms)
+✔ R4 four ordered gates count one lap; a skipped gate cannot count (0.246701ms)
+✔ R5 complete 3 real laps following physics; min lap and freeze clock (18.959506ms)
+✔ R6 prerecorded inputs produce identical complete ghost traces (28.336594ms)
+✔ R7 reset to starting line and clears all current results (0.66556ms)
+✔ R2 first off-road frame and inclusive road edges (0.725952ms)
+✔ R3 exact segment intersections, edge cases and duplicate protection (0.527543ms)
+✔ R4/R5 twelve increasing clock splits; lap end equals fourth sector; finish remains immutable (15.45775ms)
+✔ R5 printed splits add up in milliseconds without touching the original race (0.656988ms)
+✔ Stadium: tangent joins, exact lane width, envelope and equal quarter gates (2.676384ms)
+V11 reverse recovery before/after 3.818666666666667 3.8186666666666724 cooldown 5
+V11 rail inner reflected bearing -1.5707963267948966 count 1
+V11 rail outer reflected bearing 1.5707963267948966 count 1
+✔ V11 recovery uses a validated legal position, aligns forward, and never advances score (19.69739ms)
+✔ V11 off-track recovery rolls back to last valid progress without awarding a gate (0.349545ms)
+✔ V11 live inner/outer walls reflect and reduce speed with visible contact state; ghost baseline unchanged (2.767651ms)
+✔ V11 rival bump only when a live player enters a new overlap, never alters prerecorded rival (0.992261ms)
+✔ V11 baseline three laps preserve scored sequence and a finished race is immutable including recovery/contact (32.091325ms)
+V12 actual prerecorded finish times (standard/easy/hard) [ 43.35795219617302, 53.79285061819312, 36.41213790247354 ]
+✔ V12 final standings rank actual finished standard/easy/hard recordings with hypothetical player victory/defeat (54.134913ms)
+✔ V12 ties are stable by racer index; unavailable totals remain null (0.425159ms)
+V13 full-throttle barrier stress impacts: 26
+V13 actual tape ghost-input.json 43.35795219617302 {
+  peakBoost: 1,
+  slip: 0.25833880554755684,
+  impact: false,
+  recovered: false,
+  steeringValues: 30
+}
+V13 actual tape ghost-easy-input.json 53.79285061819312 {
+  peakBoost: 1,
+  slip: 0,
+  impact: true,
+  recovered: true,
+  steeringValues: 37
+}
+V13 actual tape ghost-hard-input.json 36.41213790247354 {
+  peakBoost: 1,
+  slip: 0,
+  impact: false,
+  recovered: false,
+  steeringValues: 23
+}
+✔ V13 orientation-aware body clearance across straight/bend joins and actual rail contact (51.193545ms)
+✔ V13 wall reflection uses the actual inward radial normal; injected off-road recovery cannot award a gate (0.981831ms)
+✔ V13 all three prerecorded tapes replay real controls, telemetry, beginner rail impact/recovery and standard slip (224.037944ms)
+V10 launch duration 1.5 cooldown 3
+V10 peak launch speed 28
+V10 right handbrake slip (rad) -0.1963077351773281 then 0
+V10 ghost pace easy/medium/hard seconds: [ 53.79285061819312, 43.35795219617302, 36.41213790247354 ]
+V10 burst-finish time 35.251109016404584 peak 24.013503303779295 activations 7
+✔ V10 fresh live throttle starts tapered launch; cooldown does not disable regular throttle (14.607723ms)
+✔ V10 held launch expires, physically caps at 28 and never retriggers while held (11.00779ms)
+✔ V10 launch disabled by brake or off-track; active exit cancels and maintains original off-road cap (3.711851ms)
+✔ V10 deliberate handbrake drift yields signed inertial slip and recovers normal grip (1.973377ms)
+✔ V10 easy/medium/hard replays are independent, legal, reproducible and mirrored byte-for-byte (79.544667ms)
+✔ V10 burst replay can still complete three physical laps with valid sectors and freeze (8.685489ms)
+✔ V10 stadium projection is accurate; reverse/shortcut cannot leap a credited sector (0.420231ms)
+✔ V10 rank uses credited metres before finish and stable time ordering after finish (0.303777ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 430.761447
