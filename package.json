@@ -1,0 +1,19 @@
+{
+  "name": "aurora-circuit-training",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "build:offline": "node scripts/pack.mjs",
+    "test:offline": "node tests/offline.mjs"
+  },
+  "dependencies": {
+    "playcanvas": "2.25.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.58.2"
+  }
+}

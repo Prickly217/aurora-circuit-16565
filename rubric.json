@@ -1,0 +1,117 @@
+{
+  "title": "Aurora Circuit / 极光环道",
+  "engine": "PlayCanvas 2.25.0",
+  "total": 100,
+  "preconditions": [
+    "starter/ 与 reference/ 可独立运行",
+    "WebGL2 实际加载",
+    "运行时无网络服务、无硬编码胜利或成绩"
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "points": 15,
+      "pass": "油门加速、有阻尼、刹车减速、左右转向、速度0≤v≤23（普通油门模式；自动油门爆发为独立扩展（模型默认不启用，运行界面明确启用 burstEnabled），不计分）",
+      "method": "node --test R1; browser normal keyboard",
+      "evidence": [
+        "evidence/model-tests.txt",
+        "evidence/browser-tests.txt"
+      ]
+    },
+    {
+      "id": "R2",
+      "points": 15,
+      "pass": "连续路缘护栏限制整车，碰撞明显减速并反弹；恢复合法方向后可再加速；异常离道初态限速≤8；不奖励非法过门",
+      "method": "node --test R2; browser physical edge collision and recovery",
+      "evidence": [
+        "evidence/model-tests.txt",
+        "evidence/browser-tests.txt",
+        "evidence/02-off-track.png"
+      ]
+    },
+    {
+      "id": "R3",
+      "points": 15,
+      "pass": "只有在有效路面正向通过下一门才累积，逆向、跨门、离道不计",
+      "method": "node --test R3; reverse input replay in actual browser",
+      "evidence": [
+        "evidence/model-tests.txt",
+        "evidence/browser-tests.txt",
+        "evidence/03-reverse.png"
+      ]
+    },
+    {
+      "id": "R4",
+      "points": 15,
+      "pass": "顺序四门计圈，三圈后完赛且无无效跨门",
+      "method": "node --test R4-R5; production tick driven by input in browser",
+      "evidence": [
+        "evidence/model-tests.txt",
+        "evidence/browser-tests.txt",
+        "evidence/04-driving.png"
+      ]
+    },
+    {
+      "id": "R5",
+      "points": 20,
+      "pass": "真实三圈记录，总时间等于单圈和，最佳圈取最小值；完赛后停止计时与车辆",
+      "method": "node --test R5; actual browser state/finish UI/clock freeze",
+      "evidence": [
+        "evidence/model-tests.txt",
+        "evidence/browser-tests.txt",
+        "evidence/05-finish.png"
+      ]
+    },
+    {
+      "id": "R6",
+      "points": 10,
+      "pass": "三个60Hz独立固定输入轨迹均真实完成十二门；重复回放一致、无网络，玩家不改写预录轨迹",
+      "method": "node --test R6; simultaneous in-browser simulation",
+      "evidence": [
+        "evidence/model-tests.txt",
+        "evidence/browser-tests.txt",
+        "evidence/04-driving.png",
+        "reference/ghost-input.json"
+      ]
+    },
+    {
+      "id": "R7",
+      "points": 10,
+      "pass": "重开恢复起点、零速度和计时、门进度与单圈清空、最佳圈未记录；HUD反馈合理",
+      "method": "node --test R7; actual restart button",
+      "evidence": [
+        "evidence/model-tests.txt",
+        "evidence/browser-tests.txt",
+        "evidence/06-restart.png"
+      ]
+    }
+  ],
+  "optional_extension": {
+    "score": 0,
+    "tests": [
+      "tests/v9-extras.test.mjs",
+      "evidence/browser-tests.txt",
+      "evidence/15-boost.png",
+      "evidence/16-drift.png",
+      "evidence/17-slow-wide.png",
+      "evidence/18-burst-late.png",
+      "tests/v11-contact.test.mjs",
+      "evidence/21-wall-contact.png",
+      "evidence/22-respawn-hidden.png",
+      "evidence/23-respawn-visible.png",
+      "evidence/24-mobile-respawn.png",
+      "tests/v12-standings.test.mjs",
+      "evidence/25-keyboard-wall-impact.png",
+      "evidence/26-mobile-finish.png",
+      "evidence/27-offline-wall-keyboard.png",
+      "tests/v13-rails-replay.test.mjs",
+      "evidence/28-rival-flames.png",
+      "evidence/29-rival-wall.png",
+      "evidence/30-rival-drift.png",
+      "tests/v13-production-browser.mjs",
+      "evidence/production-race-tests.txt",
+      "evidence/31-production-flags-finish.png"
+    ],
+    "description": "仅体验扩展：油门爆发、3秒冷却、惯性漂移、三档本地幽灵、实时合法距离排名、玩家护栏和接触反馈、E回正5秒、实际模型缩略图与火焰/轮胎反馈；不改变客户原始100分标准。 V12新增完整真实四车结算与固定墙接触点明显火花和温和冲刺镜头，仍不增加原100分。 V13更严格落实实体路缘护栏、真实对手物理和对应反馈，不增加原100分。"
+  }
+}

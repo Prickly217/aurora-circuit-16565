@@ -1,0 +1,596 @@
+{
+  "title": "Aurora Circuit V13",
+  "notes": "覆盖除清单自身外的所有交付文件。文件路径相对于解压后的工程目录。",
+  "files": [
+    {
+      "path": ".gitignore",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "259530e20f21adb3c7d8c04c1089e5521ae56027f3b8fe47520c2406cdf06784"
+    },
+    {
+      "path": "AI_DEVELOPMENT_TRACE.md",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "650baf662a28f8f506073ecf81bab812c963792f2414a2a2073abd0b4622c045"
+    },
+    {
+      "path": "CUSTOMER_ACCEPTANCE.md",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "d0191912a0ad0d32e1276b8b3b563962752e99aee970c2a87df4f51d4ede3483"
+    },
+    {
+      "path": "LICENSE",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "7c76914ec3f44deb19fa1695190e06b5bfb9ee72a5badfa8394f2a2e1649ea18"
+    },
+    {
+      "path": "README.md",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "2f69fe4d0a46b1bc3de7bcfba931f446f56b1e4b5fc7ec28ed150b52bdc61d23"
+    },
+    {
+      "path": "SOURCE_LICENSES.md",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "db562de9c2412855f8a487e10b1d0dc040aa2435749712faa62135c399511ecc"
+    },
+    {
+      "path": "agent_playtest.md",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "da669b3897dcc7105ad7fb159093dffaf874bfe355372c2342e8f7ee85097ee1"
+    },
+    {
+      "path": "assets/README.md",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "24455fc4cd954736a59aca4f10f06769e116d62b11b5dcaa4a418dc0843fb869"
+    },
+    {
+      "path": "assets/car-blueprint.svg",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "b39551bab063684d37bda18cb6200c86e6893a7caea28ee514722813d0e9dedf"
+    },
+    {
+      "path": "assets/car-portrait-0.png",
+      "source": "本题原创代码、说明、程序化GT模型渲染素材或配置，MIT",
+      "sha256": "3474c4eff416e459a2360462f3f4458cd5f9309411fff4dcee230bafdcdd9c9f"
+    },
+    {
+      "path": "assets/car-portrait-1.png",
+      "source": "本题原创代码、说明、程序化GT模型渲染素材或配置，MIT",
+      "sha256": "7354b6f9cedf3e9a8b7cda253241022f265d93a0a7107d5f2eb12881536cf9b8"
+    },
+    {
+      "path": "assets/car-portrait-2.png",
+      "source": "本题原创代码、说明、程序化GT模型渲染素材或配置，MIT",
+      "sha256": "7fdca2c62d5156f198277f1f682070dbb77fa98de874dde51d9bdbf844572382"
+    },
+    {
+      "path": "assets/car-portrait-3.png",
+      "source": "本题原创代码、说明、程序化GT模型渲染素材或配置，MIT",
+      "sha256": "d3e82bd655a15fe643ef3ffbb38ce6b42fa726a93258b7f63291d727c72a679e"
+    },
+    {
+      "path": "assets/ghost-easy-input.json",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "1d15ff1372230b5155eff14f0a28fb6ea63bc286400975e6347708204c253b98"
+    },
+    {
+      "path": "assets/ghost-hard-input.json",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "d83e3c9416f39dcd1070966d6dc8eaa78f95113bb9fa8bd185bac3d88ae05b58"
+    },
+    {
+      "path": "assets/ghost-input.json",
+      "source": "本题原创模拟输入，仅含控制值，MIT",
+      "sha256": "8d7d0430d431d2d3534858b587d9ca11d81321e1c3e5d8ecdea105fca560f97f"
+    },
+    {
+      "path": "assets/track-plan.svg",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "19160648f913fbdf2b83b4d743c4d1aa7c3687a1ae208d67df1462ff73a2b016"
+    },
+    {
+      "path": "brief.md",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "4ca3f31a3222271e28f0b3420684b5963933c4468da71d993fbc4e1eecd5a3ed"
+    },
+    {
+      "path": "development_notes.md",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "2d731faeb9a4ead16c6cb0cbadda3b3ce00de2ec68c7f437c8406718adde6c66"
+    },
+    {
+      "path": "evidence/01-ready.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "4fd27ad5969549c21671501e4d1f6bb0fe09a23294b4809ff082dd4a5968260d"
+    },
+    {
+      "path": "evidence/02-off-track.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "23a01cd4e273ee275425bb949a625c2b9b721816c071b8250acd6724c93a672a"
+    },
+    {
+      "path": "evidence/03-reverse.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "ff38197064d88c9f4911b28396e2a03afdff54ac87f2646ebfe4b866de039fe1"
+    },
+    {
+      "path": "evidence/04-driving.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "0a969b0e14ac069219879392b0cc08f68e317c50e95e41e7776ddbe2ae02a597"
+    },
+    {
+      "path": "evidence/05-finish.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "7cb992b5202ee764b1c00566b98e3634eada46920ec1b975f1ad995b7c56abe4"
+    },
+    {
+      "path": "evidence/06-restart.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "0d3f1a0cf95914d9bc717010b9f14f5530c8dde2c9d1dfa86e833f04b1d3c115"
+    },
+    {
+      "path": "evidence/07-mobile.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "88f5510d19ef999071f213152750fa3b34e6c60f66b5040cc09666bbaf717777"
+    },
+    {
+      "path": "evidence/08-starter.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "caa47c7239ac847bc47bc5156b4f402d0e3c425773737f28882857c9179a536f"
+    },
+    {
+      "path": "evidence/09-laptop-layout.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "f9d7187fb7a3584256f1c2affe4c670dbb6d5627d75eae6408e309981181acba"
+    },
+    {
+      "path": "evidence/10-chase.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "e83e247b285ab5ff1cff74cdf66e87d9841da777868afc6dd3c3f500167197eb"
+    },
+    {
+      "path": "evidence/11-hood.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "7ff6f291148b685d105569e8995dc15b5e8749d963013affecaa260c27b62098"
+    },
+    {
+      "path": "evidence/12-resized.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "1f01e8c44a7fcf0077b2e35f0fcfa3a421739cd97c5a2e6f3032f596d936e279"
+    },
+    {
+      "path": "evidence/14-offline-driving.png",
+      "source": "本题实际Chromium截图/验证记录，MIT",
+      "sha256": "f235c76a9af49fc62282f3f7adad4709fa9d302b96b078e143dd9f62bb0a5afc"
+    },
+    {
+      "path": "evidence/15-boost.png",
+      "source": "本题实际Chromium截图/验证记录，MIT",
+      "sha256": "5780b196bb3505641f1277da3856bb38c273b47b28560ba955293bee191fa322"
+    },
+    {
+      "path": "evidence/16-drift.png",
+      "source": "本题实际Chromium截图/验证记录，MIT",
+      "sha256": "71a884c63668e5900fa8726bfc24bcd4f33dfc33eef2b8d61bc089b5dacf90ce"
+    },
+    {
+      "path": "evidence/17-slow-wide.png",
+      "source": "本题实际Chromium截图/验证记录，MIT",
+      "sha256": "0d3f1a0cf95914d9bc717010b9f14f5530c8dde2c9d1dfa86e833f04b1d3c115"
+    },
+    {
+      "path": "evidence/18-burst-late.png",
+      "source": "本题实际Chromium截图/验证记录，MIT",
+      "sha256": "678cb887da3eac9e452678f7789342337638e107fb797b72b7f94bfdb3275dbd"
+    },
+    {
+      "path": "evidence/21-wall-contact.png",
+      "source": "本题实际Chromium截图/验证记录，MIT",
+      "sha256": "dd2659fc5196b74aae4b7d092f5440c86c3e6ca421bb939b5fc3c1f41551617f"
+    },
+    {
+      "path": "evidence/22-respawn-hidden.png",
+      "source": "本题实际Chromium截图/验证记录，MIT",
+      "sha256": "7e329b069afe894eac6448e5373e0163660654c031e4086b4415420d862cd01a"
+    },
+    {
+      "path": "evidence/23-respawn-visible.png",
+      "source": "本题实际Chromium截图/验证记录，MIT",
+      "sha256": "df567bcbb59e9e9e930607ca66a701198e4b9d167b8ba4dbab0c6de40d046a28"
+    },
+    {
+      "path": "evidence/24-mobile-respawn.png",
+      "source": "本题实际Chromium截图/验证记录，MIT",
+      "sha256": "86f51029ca8a6cb4134956030fa64eb66445f7286a2e2214bd8dad2efb93baea"
+    },
+    {
+      "path": "evidence/25-keyboard-wall-impact.png",
+      "source": "本题实际Chromium截图/验证记录，MIT",
+      "sha256": "6e1f46ffe2e080819031c5710edd39aefec339e5b0ebce4b9ac8fcf6a6244179"
+    },
+    {
+      "path": "evidence/26-mobile-finish.png",
+      "source": "本题实际Chromium截图/验证记录，MIT",
+      "sha256": "1e7dc376cef9d2a1cfddae7ee97f41e632e164ae7cc2c0291cddf1bb52fe1a7f"
+    },
+    {
+      "path": "evidence/27-offline-wall-keyboard.png",
+      "source": "本题实际Chromium截图/验证记录，MIT",
+      "sha256": "a4d4e935e6d505ebfdb55fa1dad405b44676d594ec2ac89aee6f0725961cffc0"
+    },
+    {
+      "path": "evidence/28-rival-flames.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "650d634d99a38dd2f52d2e490aa56b36e425fcc95768a8367a6af158c9902a38"
+    },
+    {
+      "path": "evidence/29-rival-wall.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "d3409ddcda08e8819f8cc060c09519c8af6d7cb4767643d6c2a9547914681007"
+    },
+    {
+      "path": "evidence/30-rival-drift.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "dc221ad66a496ebe5abd43d17dd30289da90b6afd3793b1af8a8e30ad1598337"
+    },
+    {
+      "path": "evidence/31-production-flags-finish.png",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "c5b281d39261bffb42f6bd979e243b1de5b84c67ba8b5f4d1c48ade97851fa01"
+    },
+    {
+      "path": "evidence/SHA256SUMS.txt",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "624409c6b9268d3e1566b88caab189eda4bfc4d98e1430fca954e10294465d00"
+    },
+    {
+      "path": "evidence/browser-tests.txt",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "de222df55656a820afd80e36335fb57f1b3db4a8d2c34340056e23e5c679fd3e"
+    },
+    {
+      "path": "evidence/candidate-tests.txt",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "ac678e1c186eb0766d14b8de63e2a54317bff917664c2147917d2f64a4fd8f71"
+    },
+    {
+      "path": "evidence/clean-install.txt",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "dfa47d69462db782c618afc37bbc813e0b776f5aba1cbfd34845d5cd06200132"
+    },
+    {
+      "path": "evidence/model-tests.txt",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "2779474650b319b0ddd82c0c79b2239b6fd7ef6ea138a616cceb089d508d6275"
+    },
+    {
+      "path": "evidence/offline-tests.txt",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "57af8d7b7788e310c58d2ccb8e54b37ab084e55f6a4f48982157ab5a82f9b30a"
+    },
+    {
+      "path": "evidence/production-race-tests.txt",
+      "source": "本工程实测输出或截图，第三方组件保留原始许可",
+      "sha256": "a72392a1580eaecb8356f2605b735f87be0ff781484e766df179788d1f9798ed"
+    },
+    {
+      "path": "licenses/PlayCanvas-MIT.txt",
+      "source": "保留原第三方许可或版权声明，详见 SOURCE_LICENSES.md",
+      "sha256": "42fa51ddd556be151a29f381fb97ee975825dcc454e805ea3ea9c079cca04d34"
+    },
+    {
+      "path": "licenses/Playwright-Apache-2.0.txt",
+      "source": "保留原第三方许可或版权声明，详见 SOURCE_LICENSES.md",
+      "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb"
+    },
+    {
+      "path": "licenses/Playwright-NOTICE.txt",
+      "source": "保留原第三方许可或版权声明，详见 SOURCE_LICENSES.md",
+      "sha256": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+    },
+    {
+      "path": "licenses/WebXR-Types-MIT.txt",
+      "source": "保留原第三方许可或版权声明，详见 SOURCE_LICENSES.md",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    },
+    {
+      "path": "package-lock.json",
+      "source": "由 npm 生成，依赖来源及许可详见锁文件与 SOURCE_LICENSES.md",
+      "sha256": "5073f894bfd22100d36b03345037f0fbe5c814d8779d4a4a48502d6cab79f0cf"
+    },
+    {
+      "path": "package.json",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "ceb5ca4a799ff2e0ea4d3ed9200a304aef0983c9c6ff114716d3fa00bb69ccff"
+    },
+    {
+      "path": "play.html",
+      "source": "参考实现和 PlayCanvas 2.25.0 官方引擎，内含两份 MIT 许可",
+      "sha256": "8add00639f14abed855b143f99243319b2768ceae0b34c0df851481f6665baa9"
+    },
+    {
+      "path": "reference/LICENSE",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "7c76914ec3f44deb19fa1695190e06b5bfb9ee72a5badfa8394f2a2e1649ea18"
+    },
+    {
+      "path": "reference/README.md",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "e0f5961e741c81b1db1f9a381befa460d88b83d1430d2608ed46fe37e549606b"
+    },
+    {
+      "path": "reference/arena.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "cd043addef66e51ed7474847b3847bbe38e6f18c076b61112631332eed9f6a37"
+    },
+    {
+      "path": "reference/assets/car-blueprint.svg",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "b39551bab063684d37bda18cb6200c86e6893a7caea28ee514722813d0e9dedf"
+    },
+    {
+      "path": "reference/assets/track-plan.svg",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "fd27358732c03b06fa31d7fb278e6d3ff08172bf46aba2c871213fc7e4972cee"
+    },
+    {
+      "path": "reference/audio.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "77c35954748399ac1e54f7f1b2c1cf457928d99bd95110b7c2d4fbb7a9c471c1"
+    },
+    {
+      "path": "reference/car-portraits.mjs",
+      "source": "本题原创代码、说明、程序化GT模型渲染素材或配置，MIT",
+      "sha256": "90f6dea0102e431fcc7b1cd8092b90f082f67ee087a69e3319bcb53abc4b3202"
+    },
+    {
+      "path": "reference/game.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "d9d01b8a150a30e54e758f8415c90e31c15f7032d3aed91b7b5e7b2a8b7d1429"
+    },
+    {
+      "path": "reference/ghost-easy-input.json",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "1d15ff1372230b5155eff14f0a28fb6ea63bc286400975e6347708204c253b98"
+    },
+    {
+      "path": "reference/ghost-hard-input.json",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "d83e3c9416f39dcd1070966d6dc8eaa78f95113bb9fa8bd185bac3d88ae05b58"
+    },
+    {
+      "path": "reference/ghost-input.json",
+      "source": "本题原创模拟输入，仅含控制值，MIT",
+      "sha256": "8d7d0430d431d2d3534858b587d9ca11d81321e1c3e5d8ecdea105fca560f97f"
+    },
+    {
+      "path": "reference/index.html",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "0058272e2f0e77bbff4bb8cdd170befbd6e156b4ad11f8f9ebfc2ea15c294e2d"
+    },
+    {
+      "path": "reference/licenses/PlayCanvas-MIT.txt",
+      "source": "保留原第三方许可或版权声明，详见 SOURCE_LICENSES.md",
+      "sha256": "42fa51ddd556be151a29f381fb97ee975825dcc454e805ea3ea9c079cca04d34"
+    },
+    {
+      "path": "reference/model.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "83373c2411ff4494b3de6b4f744e9923a9fc7e4c67eee34c631d5879e91db86f"
+    },
+    {
+      "path": "reference/package-lock.json",
+      "source": "由 npm 生成，依赖来源及许可详见锁文件与 SOURCE_LICENSES.md",
+      "sha256": "608436b2bbfe6b6cc14301d650bcde994e3219bc8d08cd37cd6d2d4a90343490"
+    },
+    {
+      "path": "reference/package.json",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "6179516320d2cc7cc4d7004ef1e1feaaef3e9008f63bf929df393187a44edcf7"
+    },
+    {
+      "path": "reference/paint.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "8008141b3021460d036d08ff6acf338183a56c53fcad447b7c32ddb11296abcb"
+    },
+    {
+      "path": "reference/server.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "3d4360c58c8daadc4a921dcbee6d64cb0ffd53946ca4b96f8b9b5efd5de106c4"
+    },
+    {
+      "path": "reference/style.css",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "87f0672a7d4ade83ba5da0b5b4c5467a2c3ab8cbcf711211d91272dc78517ca4"
+    },
+    {
+      "path": "reference/track.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "d940afac38b1cc99e8b5782b0e2a595b702f70faf12fcab8ed73568d2385071f"
+    },
+    {
+      "path": "rubric.json",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "fa8270af6943673bdefd9bf4526c5582db87ed91eb2c27204be9ef44f48c7502"
+    },
+    {
+      "path": "scripts/pack.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "0e943ca7fd73cfaf21d1cfde5932ae88eec36018d43d58b4b4e8e57c8495e374"
+    },
+    {
+      "path": "scripts/record-extra-ghosts.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "8873699b1b539331e2620a59605931ab9da17351db9f88e20df015e936c5a75d"
+    },
+    {
+      "path": "scripts/record.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "b76e54e5c1c6dab16ed77e4522d59ce086a2dc081826f5d485e3cd5ce1eb6c77"
+    },
+    {
+      "path": "scripts/render-cars.mjs",
+      "source": "本题原创代码、说明、程序化GT模型渲染素材或配置，MIT",
+      "sha256": "ec24c9f6eccd552fb7504501729112d9dde868a8a350e6ad19e27d269a7c6dd8"
+    },
+    {
+      "path": "scripts/verify.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "15bd2c211d849295e1b646a23b53ff2de968e650b5ec082509f9d1dd200555e2"
+    },
+    {
+      "path": "server.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "3d4360c58c8daadc4a921dcbee6d64cb0ffd53946ca4b96f8b9b5efd5de106c4"
+    },
+    {
+      "path": "starter/LICENSE",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "7c76914ec3f44deb19fa1695190e06b5bfb9ee72a5badfa8394f2a2e1649ea18"
+    },
+    {
+      "path": "starter/README.md",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "99c90901965be35f9638dd22341503b9fe1709601a0ee5815be49169bcec26af"
+    },
+    {
+      "path": "starter/arena.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "cd043addef66e51ed7474847b3847bbe38e6f18c076b61112631332eed9f6a37"
+    },
+    {
+      "path": "starter/assets/car-blueprint.svg",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "b39551bab063684d37bda18cb6200c86e6893a7caea28ee514722813d0e9dedf"
+    },
+    {
+      "path": "starter/assets/track-plan.svg",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "fd27358732c03b06fa31d7fb278e6d3ff08172bf46aba2c871213fc7e4972cee"
+    },
+    {
+      "path": "starter/audio.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "77c35954748399ac1e54f7f1b2c1cf457928d99bd95110b7c2d4fbb7a9c471c1"
+    },
+    {
+      "path": "starter/car-portraits.mjs",
+      "source": "本题原创代码、说明、程序化GT模型渲染素材或配置，MIT",
+      "sha256": "90f6dea0102e431fcc7b1cd8092b90f082f67ee087a69e3319bcb53abc4b3202"
+    },
+    {
+      "path": "starter/game.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "b8f2381dfe1b999878c1296493f3be526381840adb344f646d710cfff6703eae"
+    },
+    {
+      "path": "starter/ghost-easy-input.json",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "1d15ff1372230b5155eff14f0a28fb6ea63bc286400975e6347708204c253b98"
+    },
+    {
+      "path": "starter/ghost-hard-input.json",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "d83e3c9416f39dcd1070966d6dc8eaa78f95113bb9fa8bd185bac3d88ae05b58"
+    },
+    {
+      "path": "starter/ghost-input.json",
+      "source": "本题原创模拟输入，仅含控制值，MIT",
+      "sha256": "8d7d0430d431d2d3534858b587d9ca11d81321e1c3e5d8ecdea105fca560f97f"
+    },
+    {
+      "path": "starter/index.html",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "833a735d4a9090bc52de5ddeb852552010156eb259587000b752f11a807e80f1"
+    },
+    {
+      "path": "starter/licenses/PlayCanvas-MIT.txt",
+      "source": "保留原第三方许可或版权声明，详见 SOURCE_LICENSES.md",
+      "sha256": "42fa51ddd556be151a29f381fb97ee975825dcc454e805ea3ea9c079cca04d34"
+    },
+    {
+      "path": "starter/model.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "9957c44fc99936e4b3a41edca4f5ea6582c03165cadc29ff196dec5d9df121a8"
+    },
+    {
+      "path": "starter/package-lock.json",
+      "source": "由 npm 生成，依赖来源及许可详见锁文件与 SOURCE_LICENSES.md",
+      "sha256": "00c5b52a83bb0b469068d2148b5dda47182bcbaa8a6cf65031ef286bec2cc3f3"
+    },
+    {
+      "path": "starter/package.json",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "6bd8a82e48b1193b2c71143428286eea94804f86f0d5839a052bb836d47d53ed"
+    },
+    {
+      "path": "starter/paint.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "8008141b3021460d036d08ff6acf338183a56c53fcad447b7c32ddb11296abcb"
+    },
+    {
+      "path": "starter/server.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "3d4360c58c8daadc4a921dcbee6d64cb0ffd53946ca4b96f8b9b5efd5de106c4"
+    },
+    {
+      "path": "starter/style.css",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "87f0672a7d4ade83ba5da0b5b4c5467a2c3ab8cbcf711211d91272dc78517ca4"
+    },
+    {
+      "path": "starter/track.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "d940afac38b1cc99e8b5782b0e2a595b702f70faf12fcab8ed73568d2385071f"
+    },
+    {
+      "path": "tests/browser.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "3a4f518ba3563f783e5acd93e84d8bb72a3cbc88c2a4bdf00ec187ed13d4260d"
+    },
+    {
+      "path": "tests/candidate.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "190c729a91e4baf004a1d3f7940ed12921ba2e766cc1dfe9914d45dec93c5ce2"
+    },
+    {
+      "path": "tests/independent.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "80261f4a4564bf3a48e1b2f38e84b9effccb64df58e71e956f7b2fe933153f1f"
+    },
+    {
+      "path": "tests/model.test.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "b30610f543b4ccb03ab4e7d79d999f2d70a1366607127e96a492aa3ef93e1c6a"
+    },
+    {
+      "path": "tests/offline.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "d9c1e8bf3508bff6f295483c4d65e1c6284925929a912ca44fed70b029d46a62"
+    },
+    {
+      "path": "tests/v11-contact.test.mjs",
+      "source": "本题原创代码、说明、程序化GT模型渲染素材或配置，MIT",
+      "sha256": "e36ed845d8f3fde25bf47fb233077f1c7ab63b0ee633267b9ce9cff49f265c8d"
+    },
+    {
+      "path": "tests/v12-standings.test.mjs",
+      "source": "本题原创代码、说明、程序化GT模型渲染素材或配置，MIT",
+      "sha256": "fc1e5423fcacf9a3238e5314f2072ee8fd3744e16642e5e76d24edcbb6bbabee"
+    },
+    {
+      "path": "tests/v13-production-browser.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "00492c8f28b56c49aa9490c19f19cfee377c938afec9aeb2f22dd11eaf5125f2"
+    },
+    {
+      "path": "tests/v13-rails-replay.test.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "17eef28a7781dd4882858714a9cc85b52ebef2d32dd9e0aa71407b11337c5086"
+    },
+    {
+      "path": "tests/v9-extras.test.mjs",
+      "source": "本题原创代码、说明、素材或配置，MIT",
+      "sha256": "4d902721ed758b5d787ba05b2918da127c660b3c84c49e58d1cca9764d67ba63"
+    }
+  ]
+}
