@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>极光环道 · AURORA CIRCUIT</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
+<body><main id="game" data-phase="ready" data-view="0">
+<canvas id="screen" aria-label="极光环道赛车赛道"></canvas>
+<div class="shade"></div>
+<header class="hud top">
+  <div class="brand"><i class="mark"></i><strong>极光环道<small>AURORA CIRCUIT</small></strong></div>
+  <div class="timer"><small>总用时　/　TIME</small><b id="time">00:00.000</b></div>
+  <div class="actions">
+    <button id="view" title="切换视角 V" aria-label="切换视角"><kbd>V</kbd><span>俯视跟车</span></button>
+    <button id="audio" aria-label="音效开关" aria-pressed="true">音效 自动</button>
+    <button id="pause" aria-label="暂停" title="暂停 P">Ⅱ</button>
+    <button id="restart" title="重新开始 R"><kbd>R</kbd>重开</button>
+  </div>
+</header>
+<aside class="hud left">
+ <div class="progress">
+  <small>圈数　/　LAP</small>
+  <div class="lapnum"><b id="lap">1</b><i>/ 03</i></div>
+  <div class="gates" id="gates"><i></i><i></i><i></i><i></i></div>
+  <div id="gateText">下一门　01</div>
+  <div id="boostBox" data-status="ready" class="boostbox"><div><span><kbd>W</kbd> 油门爆发</span><strong id="boostState">就绪</strong></div><div class="boostrail"><i id="boostMeter"></i></div></div><div id="respawnBox"><span><kbd>E</kbd> 回正</span><b id="respawnState">就绪</b></div>
+ </div>
+ <div class="times"><small>单圈成绩　/　LAPS</small>
+ <ol id="lapList"><li>01 <span>—</span></li><li>02 <span>—</span></li><li>03 <span>—</span></li></ol>
+ <small>最佳单圈　/　BEST</small><b id="best">—</b></div>
+</aside>
+<aside class="hud right">
+ <div class="instrument">
+  <svg viewBox="0 0 180 125" aria-hidden="true"><path d="M20 112 A74 74 0 1 1 160 112" fill="none" stroke="#7797aa55" stroke-width="8"/>
+   <path id="speedBar" d="M20 112 A74 74 0 1 1 160 112" fill="none" stroke="currentColor" stroke-width="8" pathLength="100" stroke-dasharray="0 100"/>
+   <path d="M31 108 A62 62 0 1 1 149 108" fill="none" stroke="#e6fafb90" stroke-width="5" pathLength="100" stroke-dasharray="0.65 3.35"/></svg>
+  <div class="speed"><b id="speed">0</b><small>KM/H</small></div>
+ </div>
+ <div class="condition" id="trackState">赛道内</div>
+ <div class="ghostbox">
+  <div class="rankHead"><small>即时排名　/　POSITION</small><strong id="rankPosition">当前：第 1 名</strong></div>
+  <div id="rankList" aria-label="实时排名"></div>
+  <div class="rankGap"><span id="rankDirection">领先下一名</span><span id="rankTarget">—</span><b id="rankDistance">0.0 m</b></div>
+  <small>过门时差　/　DELTA</small><button id="compare" title="C 切换对比幽灵车"><span id="compareName">标准</span> ↻</button><b id="delta">—</b>
+ </div>
+</aside>
+<div id="nav"><canvas id="map" width="272" height="272" aria-label="下一门和两车位置"></canvas></div>
+<div id="event" role="status"></div>
+<div id="banner" class="banner">
+ <div class="lead"><i></i> TIME ATTACK　 /　 01</div>
+ <h1>AURORA<br><em>CIRCUIT</em></h1>
+ <div class="facts"><span>03 <small>圈</small></span><span>04 <small>道门</small></span><span><small>四车竞速</small></span></div>
+ <p>按油门即动力爆发，松开或结束后冷却3秒。空格＋方向漂移。</p>
+ <button id="start" class="cta" disabled>加载赛道中…</button>
+ <div class="introTip">W / ↑ 油门爆发 · A / D 转向 · S 制动 · E 回正 · 空格+方向漂移</div>
+</div>
+<div id="break" hidden><small>TIME ATTACK</small><h2>比赛暂停</h2><p>计时和幽灵车已暂停</p><button id="resume" class="cta">继续比赛　▶</button></div>
+<footer class="hud bottom"><span id="keyThrottle"><kbd>W</kbd> / ↑ 油门爆发</span><span><kbd>A</kbd><kbd>D</kbd> 转向</span><span><kbd>S</kbd> 制动</span><span><kbd>空格+方向</kbd> 漂移</span><span id="keyRespawn"><kbd>E</kbd> 回正</span><span><kbd>V</kbd> 切换视角</span><span><kbd>P</kbd> 暂停</span><span><kbd>C</kbd> 对手</span></footer>
+<div class="touch" aria-label="触屏控制"><button data-key="left" aria-label="向左">◀</button><button data-key="right" aria-label="向右">▶</button><button data-key="respawn" aria-label="回正">回正<small id="respawnPedal">就绪</small></button><button data-key="brake" aria-label="刹车">刹车</button><button data-key="throttle" aria-label="油门">油门<small id="pedalStatus">就绪</small></button></div>
+<div id="error" role="alert" hidden></div>
+</main><script type="module" src="game.mjs"></script></body></html>
